@@ -1,0 +1,30 @@
+# macOS and Windows metadata
+.DS_Store
+._*
+.AppleDouble/
+__MACOSX/
+Thumbs.db
+[Dd]esktop.ini
+
+# Microsoft Office and LibreOffice lock files
+~$*
+.~lock.*#
+
+# Local editors and temporary files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+auth.json
